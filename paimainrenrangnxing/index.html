@@ -1,0 +1,911 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>拍卖女人_当代女性艺术作品专场_女性艺术收藏平台</title>
+<meta name="description" content="拍卖女人主题艺术专场，汇集当代女性艺术家绘画、雕塑与影像作品，提供征集、估价、预展预约与线上竞拍服务。">
+<meta name="keywords" content="拍卖女人,女性艺术拍卖,当代女性艺术家,女性艺术收藏,艺术品专场">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#7a3b5e;
+  --primary-dark:#5a2a45;
+  --primary-light:#a86b8d;
+  --accent:#c98a5b;
+  --neutral-900:#22202a;
+  --neutral-700:#4a4756;
+  --neutral-500:#7b7889;
+  --neutral-300:#d7d4de;
+  --neutral-100:#f4f2f7;
+  --surface:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(34,32,42,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--neutral-900);
+  background:var(--neutral-100);
+  line-height:1.75;
+  font-size:clamp(.95rem,1.2vw,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
+.section{padding:clamp(2.6rem,6vw,4.8rem) 0}
+.section-head{margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--primary-light);font-weight:700;margin-bottom:.6rem;
+}
+h1,h2,h3{line-height:1.3;font-weight:800;letter-spacing:.01em}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);color:var(--neutral-900)}
+h3{font-size:clamp(1.1rem,1.8vw,1.3rem);color:var(--primary-dark)}
+p{color:var(--neutral-700)}
+.section-head p{margin-top:.7rem;max-width:62ch}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--neutral-300);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:900;font-size:1.18rem;color:var(--primary-dark);letter-spacing:.04em}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--primary),var(--primary-light));
+  color:#fff;font-size:.95rem;font-weight:800;flex:none;
+}
+.nav-toggle{display:none;border:1px solid var(--neutral-300);border-radius:10px;padding:.45rem .7rem;font-size:.9rem;color:var(--primary-dark)}
+.site-nav ul{display:flex;gap:1.3rem;align-items:center}
+.site-nav a{font-size:.95rem;color:var(--neutral-700);font-weight:600;padding:.3rem 0;position:relative;transition:color .2s}
+.site-nav a::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--accent);transition:width .25s}
+.site-nav a:hover,.site-nav a:focus-visible{color:var(--primary)}
+.site-nav a:hover::after{width:100%}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(105deg,rgba(58,26,45,.92) 0%,rgba(122,59,94,.82) 48%,rgba(122,59,94,.45) 100%),
+    url("https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+}
+.hero-inner{padding:clamp(3.2rem,8vw,6.5rem) 0;max-width:52rem}
+.hero h1{font-size:clamp(1.85rem,4.6vw,3.1rem);line-height:1.22}
+.hero .eyebrow{color:#f0cdb4}
+.hero p{color:#f2e6ee;margin-top:1.1rem;font-size:clamp(1rem,1.6vw,1.12rem);max-width:46rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.9rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.78rem 1.6rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#2a1b12;box-shadow:0 10px 24px rgba(201,138,91,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(201,138,91,.45)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.24)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:2.2rem;margin-top:2.4rem;padding-top:1.6rem;border-top:1px solid rgba(255,255,255,.25)}
+.hero-stats strong{display:block;font-size:clamp(1.3rem,2.4vw,1.75rem);color:#fff}
+.hero-stats span{font-size:.85rem;color:#e7d3df}
+
+/* Cards / grid */
+.grid{display:grid;gap:clamp(1rem,2.2vw,1.6rem)}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.card{
+  background:var(--surface);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 40px rgba(34,32,42,.16)}
+.card-img{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--neutral-300)}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(255,255,255,.93);
+  color:var(--primary-dark);font-size:.74rem;font-weight:700;padding:.25rem .65rem;border-radius:999px;
+}
+.card-body{padding:1.2rem 1.25rem 1.35rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.card-body p{font-size:.94rem}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.8rem;margin-top:auto;padding-top:.9rem;border-top:1px dashed var(--neutral-300);font-size:.85rem;color:var(--neutral-500)}
+.card-actions{display:flex;gap:.5rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;font-size:.82rem;font-weight:600;
+  padding:.34rem .7rem;border-radius:999px;border:1px solid var(--neutral-300);
+  color:var(--neutral-700);background:#fff;transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--primary-light);color:var(--primary)}
+.icon-btn.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.icon-btn.saved{background:var(--accent);color:#2a1b12;border-color:var(--accent)}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  padding:.45rem 1.05rem;border-radius:999px;background:#fff;border:1px solid var(--neutral-300);
+  font-size:.88rem;font-weight:600;color:var(--neutral-700);transition:all .2s;
+}
+.chip:hover{border-color:var(--primary-light);color:var(--primary)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap}
+.search-box input{
+  padding:.5rem 1rem;border-radius:999px;border:1px solid var(--neutral-300);
+  font:inherit;font-size:.9rem;min-width:200px;background:#fff;color:var(--neutral-900);
+}
+.search-box input:focus{outline:none;border-color:var(--primary-light);box-shadow:0 0 0 3px rgba(168,107,141,.18)}
+.empty-hint{display:none;padding:2rem;text-align:center;color:var(--neutral-500);background:#fff;border-radius:var(--radius)}
+
+/* Info list */
+.info-block{background:var(--surface);border-radius:var(--radius);padding:clamp(1.3rem,3vw,2rem);box-shadow:var(--shadow)}
+.info-block h3{margin-bottom:.7rem}
+.info-list{display:grid;gap:.9rem;margin-top:1rem}
+.info-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.95rem;color:var(--neutral-700)}
+.info-list li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent);margin-top:.6rem;flex:none}
+
+/* FAQ */
+.faq-item{background:#fff;border-radius:var(--radius);margin-bottom:.8rem;box-shadow:var(--shadow);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:1.05rem 1.3rem;font-weight:700;font-size:1rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--primary-dark);
+}
+.faq-q .plus{transition:transform .25s;color:var(--accent);font-size:1.25rem;line-height:1;flex:none}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.3rem}
+.faq-a p{padding-bottom:1.1rem;font-size:.94rem}
+
+/* Timeline */
+.timeline{position:relative;display:grid;gap:1.2rem}
+.timeline-item{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:1.2rem 1.4rem;border-left:4px solid var(--primary-light)}
+.timeline-item time{font-size:.82rem;font-weight:700;color:var(--accent);letter-spacing:.06em}
+.timeline-item h3{margin:.35rem 0 .4rem;font-size:1.05rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--primary-dark),var(--primary) 55%,var(--primary-light));
+  color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,4.5vw,3rem);
+  display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#f0e2ea;max-width:50ch;margin-top:.5rem}
+
+/* Footer */
+.site-footer{background:var(--neutral-900);color:#c9c6d3;padding:clamp(2.2rem,5vw,3.4rem) 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#c9c6d3;font-size:.92rem;transition:color .2s}
+.site-footer a:hover{color:var(--accent)}
+.site-footer li{margin-bottom:.45rem}
+.footer-bottom{margin-top:2rem;padding-top:1.2rem;border-top:1px solid #3a3746;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#8d8a9b}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--neutral-900);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:all .3s;z-index:200;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(28,25,36,.62);display:none;place-items:center;
+  padding:1.2rem;z-index:150;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:460px;width:100%;padding:1.6rem 1.6rem 1.3rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);position:relative;
+}
+.modal h3{margin-bottom:.6rem}
+.modal p{font-size:.94rem}
+.modal-close{position:absolute;top:.8rem;right:1rem;font-size:1.4rem;line-height:1;color:var(--neutral-500)}
+.modal .btn-primary{margin-top:1.2rem;width:100%}
+.back-top{
+  position:fixed;right:clamp(1rem,3vw,2rem);bottom:1.6rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(122,59,94,.4);opacity:0;pointer-events:none;transition:all .3s;z-index:80;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--primary-dark);transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:900px){
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--neutral-300);box-shadow:0 12px 26px rgba(34,32,42,.12);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .site-nav.open{max-height:420px}
+  .site-nav ul{flex-direction:column;align-items:stretch;gap:0;padding:.4rem 0}
+  .site-nav a{display:block;padding:.85rem clamp(1rem,4vw,2rem);border-bottom:1px solid var(--neutral-100)}
+  .site-nav a::after{display:none}
+  .header-inner{position:relative}
+  .hero-stats{gap:1.4rem}
+  .cta-band{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:480px){
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .card-actions{flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"拍卖女人",
+  "url":"https://www.paimainvren-art.example/",
+  "description":"拍卖女人主题艺术专场，聚焦当代女性艺术家作品征集、估价、预展与线上竞拍。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"拍卖女人艺术专场",
+    "logo":"https://www.paimainvren-art.example/logo.png"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.paimainvren-art.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="拍卖女人 首页">
+      <span class="logo-mark" aria-hidden="true">拍</span>
+      <span>拍卖女人</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">专场概况</a></li>
+        <li><a href="#works">重点作品</a></li>
+        <li><a href="#artists">参展艺术家</a></li>
+        <li><a href="#process">征集与竞拍</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <span class="eyebrow">2026 冬季女性艺术专场</span>
+      <h1 id="heroTitle">拍卖女人：让女性艺术家被看见的当代艺术现场</h1>
+      <p>“拍卖女人”并非对人物的标签化描述，而是一个以女性艺术创作为核心的专场主题。我们围绕绘画、雕塑、影像与装置等媒介，系统呈现当代女性艺术家在身份、经验与日常中的表达，并以公开、透明的征集、估价与竞拍流程，为藏家与创作者搭建长期可信的交流通道。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#works">浏览重点作品</a>
+        <a class="btn btn-ghost" href="#process">了解征集与竞拍</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>68</strong><span>位参展艺术家</span></div>
+        <div><strong>214</strong><span>件候选作品</span></div>
+        <div><strong>12.03</strong><span>本季预展开放日</span></div>
+        <div><strong>9 年</strong><span>女性艺术专场运营经验</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About the Special Sale</span>
+        <h2 id="aboutTitle">一个关于真实经验与长期价值的专场</h2>
+        <p>“拍卖女人”专场自创办以来坚持一条清晰原则：不以题材的猎奇性吸引流量，而以作品本身的完成度、观念深度与艺术史脉络为判断依据。每一件进入专场目录的作品，都经过来源核验、材质检测、现状记录与影像建档，再由学术顾问与市场顾问共同评估，形成可追溯的估价依据。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=900&q=80" alt="女性艺术家在工作室中完成的布面油画作品，色块层叠而富有张力" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>学术梳理先行</h3>
+            <p>每季专场均配套专题文章与艺术家访谈，说明作品的创作时间、材料技法与观念来源，帮助新藏家理解作品在艺术脉络中的位置，避免单纯依据价格或名气做判断。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1561214115-f2f134cc4912?auto=format&fit=crop&w=900&q=80" alt="展厅中陈列的女性主题雕塑与绘画作品，灯光柔和" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>预展现场开放</h3>
+            <p>预展期间提供线下预约看件，可近距离观察笔触、纸本边缘与雕塑表面处理。工作人员会记录藏家关注的细节，并在竞拍前补充高清局部图与作品状态报告。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=900&q=80" alt="女性艺术家手持画笔创作的过程特写" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>创作者长期陪伴</h3>
+            <p>专场为入选艺术家保留完整的分成与署名信息，并在成交后提供市场记录归档。我们希望“拍卖女人”成为女性艺术家职业周期中的稳定支点，而非一次性的曝光机会。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Selected Works</span>
+        <h2 id="worksTitle">重点作品与筛选</h2>
+        <p>按媒介分类浏览本季“拍卖女人”候选作品。可点击标签筛选，或使用搜索框按艺术家姓名、作品名称与媒介关键词快速定位；点击“点赞”记录你的关注，点击“收藏”可保存至个人关注清单。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品媒介筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="painting">绘画</button>
+        <button class="chip" data-filter="sculpture">雕塑</button>
+        <button class="chip" data-filter="photo">影像与摄影</button>
+        <button class="chip" data-filter="mixed">综合材料</button>
+        <div class="search-box">
+          <label for="workSearch" class="sr-only" style="position:absolute;left:-9999px">搜索作品</label>
+          <input id="workSearch" type="search" placeholder="搜索艺术家 / 作品 / 媒介" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="card" data-type="painting" data-name="林枝 无声的房间 布面油画">
+          <div class="card-img">
+            <span class="card-tag">绘画</span>
+            <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=900&q=80" alt="林枝《无声的房间》布面油画，画面以灰紫与暖白构成室内光影" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>《无声的房间》｜林枝</h3>
+            <p>布面油画，120×90cm，2025。以室内光影与留白构造日常空间的静默感，笔触克制，是艺术家“日常叙事”系列的延续。</p>
+            <div class="card-meta">
+              <span>估价 3.5–4.5 万</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-likes="27">♡ 27</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="sculpture" data-name="沈曼 生长 青铜雕塑">
+          <div class="card-img">
+            <span class="card-tag">雕塑</span>
+            <img src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=900&q=80" alt="沈曼《生长》青铜雕塑，形体呈扭曲向上生长的姿态" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>《生长》｜沈曼</h3>
+            <p>青铜着色，高 48cm，2024，版数 3/8。以扭转的躯干形态回应身体与时间的共生关系，表面保留铸造肌理。</p>
+            <div class="card-meta">
+              <span>估价 6–8 万</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-likes="41">♡ 41</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="photo" data-name="许芃 她的 摄影系列">
+          <div class="card-img">
+            <span class="card-tag">影像与摄影</span>
+            <img src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?auto=format&fit=crop&w=900&q=80" alt="许芃《她的十二个下午》摄影系列，女性在窗边阅读的场景" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>《她的十二个下午》｜许芃</h3>
+            <p>艺术微喷，40×50cm，2023，版数 1/12。十二年持续记录同一位女性友人的午后状态，形成带有档案性质的时间肖像。</p>
+            <div class="card-meta">
+              <span>估价 1.8–2.6 万</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-likes="35">♡ 35</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="mixed" data-name="苏沐 织物地图 综合材料">
+          <div class="card-img">
+            <span class="card-tag">综合材料</span>
+            <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=900&q=80" alt="苏沐《织物地图》综合材料作品，布料与丝线拼接形成抽象地形" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>《织物地图》｜苏沐</h3>
+            <p>织物、丝线、亚克力，150×100cm，2025。将家庭旧衣拆解重组为抽象地形，讨论记忆如何在材料中被反复缝合与改写。</p>
+            <div class="card-meta">
+              <span>估价 4.2–5.5 万</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-likes="52">♡ 52</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="painting" data-name="何清 红色回响 布面丙烯">
+          <div class="card-img">
+            <span class="card-tag">绘画</span>
+            <img src="https://images.unsplash.com/photo-1482160549825-59d1b23cb208?auto=format&fit=crop&w=900&q=80" alt="何清《红色回响》布面丙烯，大面积朱红与暗部形成强烈对比" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>《红色回响》｜何清</h3>
+            <p>布面丙烯，100×80cm，2024。以高饱和红色对应声音的通感经验，画面中央的形体模糊而滞留，呈现出情绪余波。</p>
+            <div class="card-meta">
+              <span>估价 2.6–3.4 万</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-likes="19">♡ 19</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="sculpture" data-name="陈屿 柔软盔甲 陶瓷雕塑">
+          <div class="card-img">
+            <span class="card-tag">雕塑</span>
+            <img src="https://images.unsplash.com/photo-1594224457894-fd8f9c5f6f8f?auto=format&fit=crop&w=900&q=80" alt="陈屿《柔软盔甲》陶瓷雕塑，釉面温润，形体带有褶皱感" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>《柔软盔甲》｜陈屿</h3>
+            <p>陶瓷、釉，高 36cm，2025。用陶瓷的坚硬质地表现衣物式的柔软褶皱，探讨保护与束缚之间的模糊边界。</p>
+            <div class="card-meta">
+              <span>估价 3–4 万</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-likes="24">♡ 24</button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有匹配的作品，请尝试其他关键词或切换分类标签。</p>
+    </div>
+  </section>
+
+  <section class="section" id="artists" aria-labelledby="artistsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Featured Artists</span>
+        <h2 id="artistsTitle">参展艺术家与创作脉络</h2>
+        <p>“拍卖女人”专场的艺术家选择兼顾代际差异与媒介多样性。以下三位创作者的实践分别指向空间叙事、身体经验与时间档案，构成本季专场的三条主要线索。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1000&q=80" alt="艺术家林枝在工作室中整理画作的半身肖像" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>林枝｜把日常空间画成情绪容器</h3>
+            <p>林枝长期关注居住空间中的光影变化。她习惯在清晨重画同一间屋子，记录光线移动与物件的偏移。其作品不追求戏剧化的女性叙事，而是让观众在安静的构图中自行进入情绪。</p>
+            <p>本季带来的《无声的房间》延续这一方法，画面中的桌面与门框构成稳定的几何骨架，色彩则保留了反复覆盖的层次痕迹。对于初次收藏当代绘画的藏家，这类作品通常具备较清晰的阅读路径。</p>
+            <div class="card-meta">
+              <span>油画 / 纸本</span>
+              <div class="card-actions">
+                <button class="icon-btn copy-link" data-copy="林枝：拍卖女人参展艺术家">🔗 复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=1000&q=80" alt="艺术家沈曼在工作台前制作雕塑模型的侧面照片" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>沈曼｜以身体重量回应时间</h3>
+            <p>沈曼的雕塑常以人体局部为出发点，但拒绝完整的人像再现。她关注的是重心、支撑与扭转，把材料从被观看的客体转向承受力的主体。青铜与陶土在她的工作台上交替出现，形成软硬对照。</p>
+            <p>《生长》的制作历时十一个月，前七版在铸造过程中被推翻。最终版本保留了模具接缝的痕迹，作为时间在材料上留下的证据。现场预展时，藏家可查看铸造版次与泥稿照片的完整档案。</p>
+            <div class="card-meta">
+              <span>青铜 / 陶瓷</span>
+              <div class="card-actions">
+                <button class="icon-btn copy-link" data-copy="沈曼：拍卖女人参展艺术家">🔗 复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1000&q=80" alt="艺术家许芃手持相机的正面肖像，背景为摄影展墙" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>许芃｜在十二年里等待同一束光</h3>
+            <p>许芃的摄影不依赖摆拍，而是建立长期的拍摄约定。《她的十二个下午》从 2012 年持续至 2023 年，每隔一个季节在同一位友人的家中拍摄一次，画面里逐渐增多的书、杯子与植物成为时间刻度。</p>
+            <p>本季展出其中的五幅代表性作品，按时间顺序排列。许芃认为，“拍卖女人”专场讨论的不是某种被观看的女性形象，而是女性在自身时间里的日常存在。影像类作品的收藏需关注版数、冲印工艺与存放条件，我们会在图录附录中逐条说明。</p>
+            <div class="card-meta">
+              <span>艺术微喷 / 录像</span>
+              <div class="card-actions">
+                <button class="icon-btn copy-link" data-copy="许芃：拍卖女人参展艺术家">🔗 复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=1000&q=80" alt="艺术家苏沐站在拼布作品前，双手轻托画框" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>苏沐｜材料即家族史的叙述者</h3>
+            <p>苏沐从家庭旧衣中提取材料，通过拆线、漂洗、染色与重新缝合，把私人记忆转化为可被观看的地质层理。她的作品在触感层面具有强烈存在感，细节需要近距离观看才能完整感知。</p>
+            <p>《织物地图》的创作过程历时半年，部分布料来自三代人的衣橱。专项文章记录了材料来源与处理步骤，帮助藏家理解作品的不可复制性，也提示日常保养需避光、控湿。</p>
+            <div class="card-meta">
+              <span>织物 / 综合材料</span>
+              <div class="card-actions">
+                <button class="icon-btn copy-link" data-copy="苏沐：拍卖女人参展艺术家">🔗 复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Consignment &amp; Bidding</span>
+        <h2 id="processTitle">征集与竞拍流程</h2>
+        <p>无论你是希望送拍的创作者，还是正在筹备收藏的买家，“拍卖女人”专场都把流程透明度放在首位。以下四个阶段构成从提交到交割的完整链路，每个阶段都有明确的反馈时效。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="info-block">
+          <h3>四个阶段</h3>
+          <ul class="info-list">
+            <li><strong>提交资料：</strong>上传作品图片、尺寸、材质、创作年份与来源说明，并附艺术家简介。</li>
+            <li><strong>学术与市场初评：</strong>三个工作日内给出是否入选、建议估价区间与补充材料清单。</li>
+            <li><strong>预展与竞拍：</strong>入选作品进入目录与线上拍场，支持现场预约看件与线上出价。</li>
+            <li><strong>成交与交割：</strong>竞拍结束后七个工作日内完成结算、包装与物流安排，同步归档成交记录。</li>
+          </ul>
+        </div>
+        <div class="info-block">
+          <h3>我们的审核标准</h3>
+          <ul class="info-list">
+            <li>作品须为艺术家本人创作，来源链条清晰，可提供基础证明。</li>
+            <li>具备相对稳定的媒介探索方向，而非单件偶发作品。</li>
+            <li>对材料与保存条件有明确说明，影像类作品须标注版数与冲印方式。</li>
+            <li>估价以近三年同类作品的公开成交情况为参考，兼顾市场热度与流动性。</li>
+          </ul>
+          <div style="margin-top:1.3rem">
+            <button class="btn btn-primary" id="openSubmit">提交送拍意向</button>
+          </div>
+        </div>
+      </div>
+      <div class="grid grid-3" style="margin-top:1.6rem">
+        <div class="info-block">
+          <h3>为新藏家的建议</h3>
+          <p>先从自己真正愿意长期观看的作品入手，把预算拆分到两到三件，避免因单件价格过高而错过更合适的作品。参加预展时可直接询问创作时间、材料处理方式与存放要求。</p>
+        </div>
+        <div class="info-block">
+          <h3>关于摄影与影像</h3>
+          <p>版数与冲印工艺直接决定作品价值。收藏前请核对收藏证书上的编号，妥善保存原始文件与打印参数，避免长时间强光直射导致色彩衰减。</p>
+        </div>
+        <div class="info-block">
+          <h3>关于雕塑与陶瓷</h3>
+          <p>运输前需确认固定方式与防震包装。陶瓷作品对温度变化较敏感，展示位置宜远离地暖与空调出风口，日常清洁以软毛刷干拭为主。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">News &amp; Notes</span>
+        <h2 id="newsTitle">专场动态与观察</h2>
+        <p>记录“拍卖女人”专场的筹备进展、专家观察与收藏提示。所有时间与安排均以本页最新公布为准，预展与宣讲会需提前预约。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <h3>冬季专场预展开放预约</h3>
+          <p>本季“拍卖女人”预展自今日起开放预约，线下看件时间为每日 10:00–18:00，建议提前一日提交预约信息。现场将提供作品状态报告与局部高清图查阅。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>图录编辑完成，新增织物与陶瓷板块</h3>
+          <p>本季图录在原有绘画与影像板块之外，新增织物与陶瓷专题，重点呈现以材料讲述私人经验的实践。图录附录补充了版次说明与保养建议。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-11-14">2026 年 11 月 14 日</time>
+          <h3>专家观察：女性艺术收藏的理性路径</h3>
+          <p>女性艺术家在二级市场的价格长期被单一维度理解。建议藏家把关注点从“身份标签”转向“创作连续性”，关注艺术家在五年以上的作品中如何持续回应同一问题。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          <h3>征集通道持续开放</h3>
+          <p>绘画、雕塑、摄影与综合材料四类作品均接受投稿。提交前请准备完整的来源说明与作品现状记录，以便加快初评进度。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>点击问题查看解答。若仍有疑问，可在送拍意向下单时附上具体问题，我们会在一到两个工作日内回复。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">“拍卖女人”专场的主题包含哪些内容？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>专场主题聚焦当代女性艺术家的创作实践，涵盖绘画、雕塑、摄影、影像与综合材料等媒介。我们讨论作品本身的完成度、观念深度与创作脉络，不将艺术家简化为身份标签。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品估价是如何形成的？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>估价综合参考艺术家近三年的展览记录、公开成交情况、作品尺寸与材料、版次以及市场流动性。新入场的艺术家通常采用较为保守的估价区间，以留出成交空间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">送拍是否需要支付前期费用？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>初评与提交资料不收取费用。若作品进入图录，可能产生拍摄、建档与图录版面等成本，相关标准会在确认入选时以书面形式说明，并提前征得同意。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参加线上竞拍与预约看件？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>线上竞拍需先完成注册与身份核验，出价前请确认作品资料、版次与状态报告。线下预展看件建议提前一日预约，以便安排专人陪同讲解与细节查看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成交后作品的运输与保险如何安排？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>结算完成后可自行提取或委托专场对接的物流方。我们会根据媒介提供包装建议，陶瓷与雕塑类作品采用定制防震箱；跨城市运输可协助投保，费用按实际报价结算。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把这个专场分享给同样关注女性艺术的人</h2>
+          <p>好的作品需要被更多人看到。你可以复制本页链接，或把专场信息转给正在筹备收藏的朋友。</p>
+        </div>
+        <div style="display:flex;gap:.8rem;flex-wrap:wrap">
+          <button class="btn btn-primary" id="shareBtn">分享专场</button>
+          <button class="btn btn-ghost" id="copyPageBtn">复制链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>拍卖女人</h4>
+        <p style="color:#a8a5b8;font-size:.92rem">当代女性艺术专场，围绕绘画、雕塑、影像与综合材料展开征集、预展与竞拍，致力于提供可追溯的收藏路径。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">专场概况</a></li>
+          <li><a href="#works">重点作品</a></li>
+          <li><a href="#artists">参展艺术家</a></li>
+          <li><a href="#process">征集与竞拍</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务信息</h4>
+        <ul>
+          <li>征集咨询：工作日 10:00–18:00</li>
+          <li>预展预约：需提前一日提交</li>
+          <li>结算周期：拍卖结束 7 个工作日内</li>
+          <li>联系邮箱：hello@paimainvren-art.example</li>
+        </ul>
+      </div>
+      <div>
+        <h4>收藏提示</h4>
+        <ul>
+          <li>绘画作品避免阳光直射</li>
+          <li>陶瓷雕塑注意控温与防震</li>
+          <li>摄影作品保存原始文件</li>
+          <li>所有成交记录长期归档</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 拍卖女人艺术专场 · 本页信息更新时间 2026/12/03</span>
+      <span>女性艺术拍卖 · 当代女性艺术家 · 女性艺术收藏</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="modal-close" id="closeSubmit" aria-label="关闭">×</button>
+    <h3 id="submitTitle">提交送拍意向</h3>
+    <p>请在邮件中附上作品图片、尺寸、材质、创作年份与来源说明，并注明“拍卖女人专场投稿”。我们会在三个工作日内完成初评并回复。</p>
+    <p style="margin-top:.8rem;color:var(--primary);font-weight:700">hello@paimainvren-art.example</p>
+    <button class="btn btn-primary" id="copyMail">复制邮箱地址</button>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Filter + search */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#workGrid .card');
+  var emptyHint = document.getElementById('emptyHint');
+  var searchInput = document.getElementById('workSearch');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var type = card.dataset.type;
+      var name = (card.dataset.name || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchType = (activeFilter === 'all' || type === activeFilter);
+      var matchQuery = (!q || name.indexOf(q) > -1 || text.indexOf(q) > -1);
+      var show = matchType && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Like */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = parseInt(btn.dataset.likes, 10);
+      if(btn.classList.contains('active')){
+        btn.classList.remove('active');
+        n = n - 1;
+        btn.textContent = '♡ ' + n;
+      }else{
+        btn.classList.add('active');
+        n = n + 1;
+        btn.textContent = '♥ ' + n;
+        showToast('已记录你的关注');
+      }
+      btn.dataset.likes = n;
+    });
+  });
+
+  /* Save */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入关注清单' : '已取消收藏');
+    });
+  });
+
+  /* Copy link buttons */
+  document.querySelectorAll('.copy-link').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.dataset.copy || location.href;
+      copyText(text).then(function(){
+        showToast('链接信息已复制');
+      });
+    });
+  });
+
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text).catch(function(){ fallbackCopy(text); });
+    }
+    fallbackCopy(text);
+    return Promise.resolve();
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* Share & copy page */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title:'拍卖女人', text:'当代女性艺术专场，欢迎预约预展与浏览作品。', url: location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){ showToast('分享已取消'); });
+    }else{
+      copyText(location.href).then(function(){ showToast('分享链接已复制，可直接发送'); });
+    }
+  });
+  document.getElementById('copyPageBtn').addEventListener('click', function(){
+    copyText(location.href).then(function(){ showToast('本页链接已复制'); });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* Submit modal */
+  var submitModal = document.getElementById('submitModal');
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    submitModal.classList.add('show');
+  });
+  document.getElementById('closeSubmit').addEventListener('click', closeModal);
+  submitModal.addEventListener('click', function(e){
+    if(e.target === submitModal) closeModal();
+  });
+  function closeModal(){ submitModal.classList.remove('show'); }
+  document.getElementById('copyMail').addEventListener('click', function(){
+    copyText('hello@paimainvren-art.example').then(function(){
+      showToast('邮箱地址已复制');
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* Back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 500);
+  }, { passive:true });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
